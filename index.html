@@ -1,0 +1,172 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>韩语名字生成器 | 韩语社专属</title>
+    <style>
+        :root {
+            --primary-color: #4A90E2;
+            --bg-color: #F5F7FA;
+            --card-bg: #FFFFFF;
+            --text-main: #333333;
+            --text-light: #888888;
+        }
+
+        body {
+            font-family: 'Apple SD Gothic Neo', 'Malgun Gothic', 'Microsoft YaHei', sans-serif;
+            background-color: var(--bg-color);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: var(--text-main);
+        }
+
+        .container {
+            background-color: var(--card-bg);
+            padding: 40px 30px;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+            text-align: center;
+            width: 90%;
+            max-width: 400px;
+        }
+
+        h1 {
+            font-size: 24px;
+            margin-bottom: 10px;
+            color: var(--primary-color);
+        }
+
+        p {
+            font-size: 14px;
+            color: var(--text-light);
+            margin-bottom: 30px;
+        }
+
+        .input-group {
+            display: flex;
+            flex-direction: column;
+            gap: 15px;
+            margin-bottom: 30px;
+        }
+
+        input {
+            padding: 15px;
+            border: 2px solid #E1E8F0;
+            border-radius: 10px;
+            font-size: 16px;
+            outline: none;
+            transition: border-color 0.3s;
+            text-align: center;
+        }
+
+        input:focus {
+            border-color: var(--primary-color);
+        }
+
+        button {
+            background-color: var(--primary-color);
+            color: white;
+            border: none;
+            padding: 15px;
+            border-radius: 10px;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s, transform 0.1s;
+        }
+
+        button:hover {
+            background-color: #357ABD;
+        }
+
+        button:active {
+            transform: scale(0.98);
+        }
+
+        .result-area {
+            min-height: 80px;
+            padding: 20px;
+            background-color: var(--bg-color);
+            border-radius: 10px;
+            display: none; /* 初始状态隐藏 */
+        }
+
+        .korean-name {
+            font-size: 32px;
+            font-weight: bold;
+            color: var(--primary-color);
+            margin-bottom: 5px;
+        }
+
+        .pronunciation {
+            font-size: 14px;
+            color: var(--text-light);
+        }
+    </style>
+</head>
+<body>
+
+    <div class="container">
+        <h1>✨ 韩文名字生成器</h1>
+        <p>输入你的中文姓名，获取你的专属韩语名！</p>
+
+        <div class="input-group">
+            <input type="text" id="cnName" placeholder="例如：文涛" maxlength="4">
+            <button onclick="generateName()">生成我的韩文名</button>
+        </div>
+
+        <div class="result-area" id="resultArea">
+            <div class="korean-name" id="krName"></div>
+            <div class="pronunciation" id="romanization"></div>
+        </div>
+    </div>
+
+    <script src="dict.js"></script>
+    
+    <script>
+        function generateName() {
+            const input = document.getElementById('cnName').value.trim();
+            const resultArea = document.getElementById('resultArea');
+            const krNameDiv = document.getElementById('krName');
+            const romDiv = document.getElementById('romanization');
+
+            if (!input) {
+                alert("请输入你的中文名字哦！");
+                return;
+            }
+
+            let krResult = '';
+            let romResult = '';
+            let hasUnknownChar = false;
+
+            for (let i = 0; i < input.length; i++) {
+                const char = input[i];
+                
+                // 检查字典中是否有这个汉字，并且韩文结果不为空
+                if (hanjaToHangul && hanjaToHangul[char] && hanjaToHangul[char].kr) {
+                    krResult += hanjaToHangul[char].kr;
+                    romResult += hanjaToHangul[char].rom + ' ';
+                } else {
+                    krResult += '❓';
+                    romResult += '? ';
+                    hasUnknownChar = true;
+                }
+            }
+
+            krNameDiv.innerText = krResult;
+            romDiv.innerText = romResult.trim();
+            resultArea.style.display = 'block';
+
+            if (hasUnknownChar) {
+                setTimeout(() => {
+                    alert("遇到超冷门的生僻字啦！可以试试换个常用的字哦~");
+                }, 100);
+            }
+        }
+    </script>
+</body>
+</html>
