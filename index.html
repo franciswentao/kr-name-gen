@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>韩语名字生成器 | 韩语社专属</title>
+    <title>韩语名字生成器 | 同济韩语社</title>
     <style>
         :root {
             --primary-color: #4A90E2;
@@ -19,9 +19,10 @@
             display: flex;
             justify-content: center;
             align-items: center;
-            height: 100vh;
+            min-height: 100vh;
             margin: 0;
             color: var(--text-main);
+            padding: 20px 0;
         }
 
         .container {
@@ -34,16 +35,34 @@
             max-width: 400px;
         }
 
+        /* 新增：社团徽章样式 */
+        .club-logo {
+            width: 80px;
+            height: 80px;
+            border-radius: 50%;
+            object-fit: cover;
+            margin-bottom: 15px;
+            box-shadow: 0 4px 15px rgba(74, 144, 226, 0.15);
+            border: 2px solid #FFFFFF;
+        }
+
         h1 {
             font-size: 24px;
-            margin-bottom: 10px;
+            margin-bottom: 12px;
             color: var(--primary-color);
         }
 
-        p {
-            font-size: 14px;
-            color: var(--text-light);
-            margin-bottom: 30px;
+        /* 新增：Slogan 标签样式 */
+        .slogan {
+            display: inline-block;
+            font-size: 12px;
+            color: var(--primary-color);
+            background-color: rgba(74, 144, 226, 0.08);
+            padding: 6px 16px;
+            border-radius: 20px;
+            margin-bottom: 25px;
+            font-weight: 500;
+            letter-spacing: 0.5px;
         }
 
         .input-group {
@@ -92,7 +111,7 @@
             padding: 20px;
             background-color: var(--bg-color);
             border-radius: 10px;
-            display: none; /* 初始状态隐藏 */
+            display: none;
         }
 
         .korean-name {
@@ -111,11 +130,14 @@
 <body>
 
     <div class="container">
+        <img src="logo.png" alt="社团徽章" class="club-logo" onerror="this.style.display='none'"> 
+        
         <h1>✨ 韩文名字生成器</h1>
-        <p>输入你的中文姓名，获取你的专属韩语名！</p>
+        
+        <div class="slogan">同济韩语社：打造跨文化交流与职业赋能复合平台</div>
 
         <div class="input-group">
-            <input type="text" id="cnName" placeholder="例如：文涛" maxlength="4">
+            <input type="text" id="cnName" placeholder="输入中文姓名，例如：文涛" maxlength="4">
             <button onclick="generateName()">生成我的韩文名</button>
         </div>
 
@@ -145,8 +167,6 @@
 
             for (let i = 0; i < input.length; i++) {
                 const char = input[i];
-                
-                // 检查字典中是否有这个汉字，并且韩文结果不为空
                 if (hanjaToHangul && hanjaToHangul[char] && hanjaToHangul[char].kr) {
                     krResult += hanjaToHangul[char].kr;
                     romResult += hanjaToHangul[char].rom + ' ';

@@ -261,7 +261,7 @@ const hanjaToHangul = {
     },
     "乁": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "乂": {
         "kr": "예",
@@ -561,7 +561,7 @@ const hanjaToHangul = {
     },
     "二": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "亍": {
         "kr": "촉",
@@ -917,7 +917,7 @@ const hanjaToHangul = {
     },
     "以": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "仦": {
         "kr": "초",
@@ -1065,7 +1065,7 @@ const hanjaToHangul = {
     },
     "伊": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "伋": {
         "kr": "급",
@@ -1221,7 +1221,7 @@ const hanjaToHangul = {
     },
     "伱": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "伲": {
         "kr": "탁",
@@ -1277,7 +1277,7 @@ const hanjaToHangul = {
     },
     "伿": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "佀": {
         "kr": "사",
@@ -1285,7 +1285,7 @@ const hanjaToHangul = {
     },
     "佁": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "佂": {
         "kr": "정",
@@ -1409,7 +1409,7 @@ const hanjaToHangul = {
     },
     "你": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "佡": {
         "kr": "헌",
@@ -1489,7 +1489,7 @@ const hanjaToHangul = {
     },
     "佴": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "併": {
         "kr": "병",
@@ -1565,7 +1565,7 @@ const hanjaToHangul = {
     },
     "侇": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "侈": {
         "kr": "치",
@@ -1621,7 +1621,7 @@ const hanjaToHangul = {
     },
     "侕": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "侖": {
         "kr": "윤",
@@ -1857,7 +1857,7 @@ const hanjaToHangul = {
     },
     "俐": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "俑": {
         "kr": "용",
@@ -1893,11 +1893,11 @@ const hanjaToHangul = {
     },
     "俙": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "俚": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "俛": {
         "kr": "면",
@@ -1969,7 +1969,7 @@ const hanjaToHangul = {
     },
     "俬": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "俭": {
         "kr": "검",
@@ -2269,7 +2269,7 @@ const hanjaToHangul = {
     },
     "倷": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "倸": {
         "kr": "채",
@@ -2905,7 +2905,7 @@ const hanjaToHangul = {
     },
     "僖": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "僗": {
         "kr": "노",
@@ -3193,7 +3193,7 @@ const hanjaToHangul = {
     },
     "儞": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "償": {
         "kr": "상",
@@ -3469,7 +3469,7 @@ const hanjaToHangul = {
     },
     "兣": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "兤": {
         "kr": "황",
@@ -3961,7 +3961,7 @@ const hanjaToHangul = {
     },
     "凞": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "凟": {
         "kr": "독",
@@ -4181,7 +4181,7 @@ const hanjaToHangul = {
     },
     "刕": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "刖": {
         "kr": "월",
@@ -4261,7 +4261,7 @@ const hanjaToHangul = {
     },
     "利": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "刪": {
         "kr": "산",
@@ -4309,7 +4309,7 @@ const hanjaToHangul = {
     },
     "刵": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "制": {
         "kr": "제",
@@ -4429,7 +4429,7 @@ const hanjaToHangul = {
     },
     "剓": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "剔": {
         "kr": "척",
@@ -4585,7 +4585,7 @@ const hanjaToHangul = {
     },
     "剺": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "剻": {
         "kr": "부",
@@ -4709,7 +4709,7 @@ const hanjaToHangul = {
     },
     "劙": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "劚": {
         "kr": "촉",
@@ -5233,7 +5233,7 @@ const hanjaToHangul = {
     },
     "匜": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "匝": {
         "kr": "잡",
@@ -5729,7 +5729,7 @@ const hanjaToHangul = {
     },
     "厘": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "厙": {
         "kr": "사",
@@ -6205,7 +6205,7 @@ const hanjaToHangul = {
     },
     "吏": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "吐": {
         "kr": "토",
@@ -6537,7 +6537,7 @@ const hanjaToHangul = {
     },
     "呢": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "呣": {
         "kr": "무",
@@ -6577,7 +6577,7 @@ const hanjaToHangul = {
     },
     "呬": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "呭": {
         "kr": "예",
@@ -6789,7 +6789,7 @@ const hanjaToHangul = {
     },
     "咡": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "咢": {
         "kr": "악",
@@ -6805,11 +6805,11 @@ const hanjaToHangul = {
     },
     "咥": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "咦": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "咧": {
         "kr": "열",
@@ -6909,7 +6909,7 @@ const hanjaToHangul = {
     },
     "咿": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "哀": {
         "kr": "애",
@@ -7077,7 +7077,7 @@ const hanjaToHangul = {
     },
     "哩": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "哪": {
         "kr": "나",
@@ -7225,11 +7225,11 @@ const hanjaToHangul = {
     },
     "唎": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "唏": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "唐": {
         "kr": "당",
@@ -7793,7 +7793,7 @@ const hanjaToHangul = {
     },
     "喜": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "喝": {
         "kr": "갈",
@@ -7877,7 +7877,7 @@ const hanjaToHangul = {
     },
     "喱": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "喲": {
         "kr": "약",
@@ -8429,7 +8429,7 @@ const hanjaToHangul = {
     },
     "嘻": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "嘼": {
         "kr": "축",
@@ -8621,7 +8621,7 @@ const hanjaToHangul = {
     },
     "噫": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "噬": {
         "kr": "서",
@@ -8829,7 +8829,7 @@ const hanjaToHangul = {
     },
     "嚟": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "嚠": {
         "kr": "유",
@@ -8901,7 +8901,7 @@ const hanjaToHangul = {
     },
     "嚱": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "嚲": {
         "kr": "타",
@@ -8977,7 +8977,7 @@ const hanjaToHangul = {
     },
     "囄": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "囅": {
         "kr": "천",
@@ -9013,7 +9013,7 @@ const hanjaToHangul = {
     },
     "囍": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "囎": {
         "kr": "증",
@@ -9405,7 +9405,7 @@ const hanjaToHangul = {
     },
     "圯": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "地": {
         "kr": "지",
@@ -9633,7 +9633,7 @@ const hanjaToHangul = {
     },
     "坨": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "坩": {
         "kr": "감",
@@ -9653,7 +9653,7 @@ const hanjaToHangul = {
     },
     "坭": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "坮": {
         "kr": "대",
@@ -10169,7 +10169,7 @@ const hanjaToHangul = {
     },
     "埮": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "埯": {
         "kr": "암",
@@ -11485,7 +11485,7 @@ const hanjaToHangul = {
     },
     "夷": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "夸": {
         "kr": "과",
@@ -11961,7 +11961,7 @@ const hanjaToHangul = {
     },
     "妮": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "妯": {
         "kr": "축",
@@ -11981,7 +11981,7 @@ const hanjaToHangul = {
     },
     "妳": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "妴": {
         "kr": "원",
@@ -12193,7 +12193,7 @@ const hanjaToHangul = {
     },
     "姨": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "姩": {
         "kr": "연",
@@ -12209,7 +12209,7 @@ const hanjaToHangul = {
     },
     "姬": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "姭": {
         "kr": "험",
@@ -12337,7 +12337,7 @@ const hanjaToHangul = {
     },
     "娌": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "娍": {
         "kr": "성",
@@ -12493,7 +12493,7 @@ const hanjaToHangul = {
     },
     "娳": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "娴": {
         "kr": "한",
@@ -12865,7 +12865,7 @@ const hanjaToHangul = {
     },
     "媐": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "媑": {
         "kr": "중",
@@ -13185,7 +13185,7 @@ const hanjaToHangul = {
     },
     "嫠": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "嫡": {
         "kr": "적",
@@ -13349,7 +13349,7 @@ const hanjaToHangul = {
     },
     "嬉": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "嬊": {
         "kr": "연",
@@ -13613,7 +13613,7 @@ const hanjaToHangul = {
     },
     "孋": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "孌": {
         "kr": "연",
@@ -13789,7 +13789,7 @@ const hanjaToHangul = {
     },
     "孷": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "學": {
         "kr": "학",
@@ -13981,7 +13981,7 @@ const hanjaToHangul = {
     },
     "宧": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "宨": {
         "kr": "조",
@@ -14409,15 +14409,15 @@ const hanjaToHangul = {
     },
     "尒": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "尓": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "尔": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "尕": {
         "kr": "소",
@@ -14577,7 +14577,7 @@ const hanjaToHangul = {
     },
     "尼": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "尽": {
         "kr": "진",
@@ -14605,7 +14605,7 @@ const hanjaToHangul = {
     },
     "屃": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "屄": {
         "kr": "비",
@@ -14669,11 +14669,11 @@ const hanjaToHangul = {
     },
     "屓": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "屔": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "展": {
         "kr": "전",
@@ -14741,7 +14741,7 @@ const hanjaToHangul = {
     },
     "履": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "屦": {
         "kr": "구",
@@ -14773,7 +14773,7 @@ const hanjaToHangul = {
     },
     "屭": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "屮": {
         "kr": "좌",
@@ -15165,7 +15165,7 @@ const hanjaToHangul = {
     },
     "峏": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "峐": {
         "kr": "해",
@@ -15181,7 +15181,7 @@ const hanjaToHangul = {
     },
     "峓": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "峔": {
         "kr": "모",
@@ -15213,7 +15213,7 @@ const hanjaToHangul = {
     },
     "峛": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "峜": {
         "kr": "계",
@@ -15241,7 +15241,7 @@ const hanjaToHangul = {
     },
     "峢": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "峣": {
         "kr": "요",
@@ -15305,7 +15305,7 @@ const hanjaToHangul = {
     },
     "峲": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "峳": {
         "kr": "유",
@@ -15441,7 +15441,7 @@ const hanjaToHangul = {
     },
     "崔": {
         "kr": "최",
-        "rom": "Choe"
+        "rom": "Choi"
     },
     "崕": {
         "kr": "애",
@@ -15593,7 +15593,7 @@ const hanjaToHangul = {
     },
     "崺": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "崻": {
         "kr": "치",
@@ -16157,7 +16157,7 @@ const hanjaToHangul = {
     },
     "巇": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "巈": {
         "kr": "국",
@@ -16329,7 +16329,7 @@ const hanjaToHangul = {
     },
     "已": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "巳": {
         "kr": "사",
@@ -16353,7 +16353,7 @@ const hanjaToHangul = {
     },
     "巸": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "巹": {
         "kr": "근",
@@ -16433,7 +16433,7 @@ const hanjaToHangul = {
     },
     "希": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "帍": {
         "kr": "호",
@@ -17253,7 +17253,7 @@ const hanjaToHangul = {
     },
     "廙": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "廚": {
         "kr": "주",
@@ -17417,7 +17417,7 @@ const hanjaToHangul = {
     },
     "异": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "弃": {
         "kr": "기",
@@ -17461,7 +17461,7 @@ const hanjaToHangul = {
     },
     "弍": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "弎": {
         "kr": "삼",
@@ -17473,7 +17473,7 @@ const hanjaToHangul = {
     },
     "弐": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "弑": {
         "kr": "시",
@@ -17517,7 +17517,7 @@ const hanjaToHangul = {
     },
     "弛": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "弜": {
         "kr": "강",
@@ -17585,7 +17585,7 @@ const hanjaToHangul = {
     },
     "弬": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "弭": {
         "kr": "미",
@@ -17773,19 +17773,19 @@ const hanjaToHangul = {
     },
     "彛": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "彜": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "彝": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "彞": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "彟": {
         "kr": "확",
@@ -17825,7 +17825,7 @@ const hanjaToHangul = {
     },
     "彨": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "彩": {
         "kr": "채",
@@ -17865,7 +17865,7 @@ const hanjaToHangul = {
     },
     "彲": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "彳": {
         "kr": "척",
@@ -18325,7 +18325,7 @@ const hanjaToHangul = {
     },
     "忥": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "忦": {
         "kr": "개",
@@ -18565,7 +18565,7 @@ const hanjaToHangul = {
     },
     "怡": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "怢": {
         "kr": "돌",
@@ -18597,7 +18597,7 @@ const hanjaToHangul = {
     },
     "怩": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "怪": {
         "kr": "괴",
@@ -18609,7 +18609,7 @@ const hanjaToHangul = {
     },
     "怬": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "怭": {
         "kr": "필",
@@ -18809,7 +18809,7 @@ const hanjaToHangul = {
     },
     "恞": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "恟": {
         "kr": "흉",
@@ -19029,7 +19029,7 @@ const hanjaToHangul = {
     },
     "悕": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "悖": {
         "kr": "패",
@@ -19061,7 +19061,7 @@ const hanjaToHangul = {
     },
     "悝": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "悞": {
         "kr": "오",
@@ -19077,7 +19077,7 @@ const hanjaToHangul = {
     },
     "悡": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "悢": {
         "kr": "양",
@@ -19101,11 +19101,11 @@ const hanjaToHangul = {
     },
     "悧": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "您": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "悩": {
         "kr": "뇌",
@@ -20065,11 +20065,11 @@ const hanjaToHangul = {
     },
     "憘": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "憙": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "憚": {
         "kr": "탄",
@@ -20541,7 +20541,7 @@ const hanjaToHangul = {
     },
     "戏": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "成": {
         "kr": "성",
@@ -20669,7 +20669,7 @@ const hanjaToHangul = {
     },
     "戯": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "戰": {
         "kr": "전",
@@ -20677,11 +20677,11 @@ const hanjaToHangul = {
     },
     "戱": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "戲": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "戳": {
         "kr": "착",
@@ -20757,7 +20757,7 @@ const hanjaToHangul = {
     },
     "扅": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "扆": {
         "kr": "의",
@@ -21197,7 +21197,7 @@ const hanjaToHangul = {
     },
     "抳": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "抴": {
         "kr": "설",
@@ -22893,7 +22893,7 @@ const hanjaToHangul = {
     },
     "摛": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "摜": {
         "kr": "관",
@@ -23685,7 +23685,7 @@ const hanjaToHangul = {
     },
     "攡": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "攢": {
         "kr": "찬",
@@ -23785,7 +23785,7 @@ const hanjaToHangul = {
     },
     "攺": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "攻": {
         "kr": "공",
@@ -23941,7 +23941,7 @@ const hanjaToHangul = {
     },
     "敡": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "敢": {
         "kr": "감",
@@ -24377,7 +24377,7 @@ const hanjaToHangul = {
     },
     "旎": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "族": {
         "kr": "족",
@@ -24953,7 +24953,7 @@ const hanjaToHangul = {
     },
     "晞": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "晟": {
         "kr": "성",
@@ -25113,7 +25113,7 @@ const hanjaToHangul = {
     },
     "暆": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "暇": {
         "kr": "가",
@@ -25341,7 +25341,7 @@ const hanjaToHangul = {
     },
     "暿": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "曀": {
         "kr": "에",
@@ -25497,7 +25497,7 @@ const hanjaToHangul = {
     },
     "曦": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "曧": {
         "kr": "융",
@@ -25809,7 +25809,7 @@ const hanjaToHangul = {
     },
     "朴": {
         "kr": "박",
-        "rom": "Bak"
+        "rom": "Park"
     },
     "朵": {
         "kr": "타",
@@ -25913,7 +25913,7 @@ const hanjaToHangul = {
     },
     "李": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "杏": {
         "kr": "행",
@@ -25973,7 +25973,7 @@ const hanjaToHangul = {
     },
     "杝": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "杞": {
         "kr": "기",
@@ -26205,7 +26205,7 @@ const hanjaToHangul = {
     },
     "林": {
         "kr": "임",
-        "rom": "Im"
+        "rom": "Lim"
     },
     "枘": {
         "kr": "예",
@@ -26309,7 +26309,7 @@ const hanjaToHangul = {
     },
     "枱": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "枲": {
         "kr": "시",
@@ -26377,7 +26377,7 @@ const hanjaToHangul = {
     },
     "柂": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "柃": {
         "kr": "영",
@@ -26389,7 +26389,7 @@ const hanjaToHangul = {
     },
     "柅": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "柆": {
         "kr": "납",
@@ -26805,11 +26805,11 @@ const hanjaToHangul = {
     },
     "栭": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "栮": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "栯": {
         "kr": "욱",
@@ -26925,7 +26925,7 @@ const hanjaToHangul = {
     },
     "桋": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "桌": {
         "kr": "탁",
@@ -27105,7 +27105,7 @@ const hanjaToHangul = {
     },
     "桸": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "桹": {
         "kr": "낭",
@@ -27297,11 +27297,11 @@ const hanjaToHangul = {
     },
     "梨": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "梩": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "梪": {
         "kr": "두",
@@ -27361,7 +27361,7 @@ const hanjaToHangul = {
     },
     "梸": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "梹": {
         "kr": "빈",
@@ -27405,7 +27405,7 @@ const hanjaToHangul = {
     },
     "棃": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "棄": {
         "kr": "기",
@@ -27873,7 +27873,7 @@ const hanjaToHangul = {
     },
     "椸": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "椹": {
         "kr": "침",
@@ -28697,7 +28697,7 @@ const hanjaToHangul = {
     },
     "樆": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "樇": {
         "kr": "수",
@@ -28873,7 +28873,7 @@ const hanjaToHangul = {
     },
     "樲": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "樳": {
         "kr": "심",
@@ -29129,7 +29129,7 @@ const hanjaToHangul = {
     },
     "橲": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "橳": {
         "kr": "승",
@@ -29405,7 +29405,7 @@ const hanjaToHangul = {
     },
     "檷": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "檸": {
         "kr": "영",
@@ -29917,7 +29917,7 @@ const hanjaToHangul = {
     },
     "欷": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "欸": {
         "kr": "애",
@@ -29997,7 +29997,7 @@ const hanjaToHangul = {
     },
     "歋": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "歌": {
         "kr": "가",
@@ -30041,7 +30041,7 @@ const hanjaToHangul = {
     },
     "歖": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "歗": {
         "kr": "소",
@@ -30289,7 +30289,7 @@ const hanjaToHangul = {
     },
     "殔": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "殕": {
         "kr": "부",
@@ -30617,7 +30617,7 @@ const hanjaToHangul = {
     },
     "毦": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "毧": {
         "kr": "융",
@@ -30729,7 +30729,7 @@ const hanjaToHangul = {
     },
     "氂": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "氃": {
         "kr": "동",
@@ -31637,7 +31637,7 @@ const hanjaToHangul = {
     },
     "泥": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "泦": {
         "kr": "국",
@@ -31805,7 +31805,7 @@ const hanjaToHangul = {
     },
     "洏": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "洐": {
         "kr": "행",
@@ -31869,7 +31869,7 @@ const hanjaToHangul = {
     },
     "洟": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "洠": {
         "kr": "모",
@@ -31881,7 +31881,7 @@ const hanjaToHangul = {
     },
     "洢": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "洣": {
         "kr": "미",
@@ -31941,7 +31941,7 @@ const hanjaToHangul = {
     },
     "洱": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "洲": {
         "kr": "주",
@@ -32129,7 +32129,7 @@ const hanjaToHangul = {
     },
     "浠": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "浡": {
         "kr": "발",
@@ -32177,7 +32177,7 @@ const hanjaToHangul = {
     },
     "浬": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "浭": {
         "kr": "경",
@@ -32193,7 +32193,7 @@ const hanjaToHangul = {
     },
     "浰": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "浱": {
         "kr": "순",
@@ -32345,7 +32345,7 @@ const hanjaToHangul = {
     },
     "涖": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "涗": {
         "kr": "세",
@@ -33869,7 +33869,7 @@ const hanjaToHangul = {
     },
     "漓": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "演": {
         "kr": "연",
@@ -34213,7 +34213,7 @@ const hanjaToHangul = {
     },
     "潩": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "潪": {
         "kr": "지",
@@ -34641,7 +34641,7 @@ const hanjaToHangul = {
     },
     "濔": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "濕": {
         "kr": "습",
@@ -35773,7 +35773,7 @@ const hanjaToHangul = {
     },
     "烯": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "烰": {
         "kr": "부",
@@ -35845,7 +35845,7 @@ const hanjaToHangul = {
     },
     "焁": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "焂": {
         "kr": "숙",
@@ -35873,7 +35873,7 @@ const hanjaToHangul = {
     },
     "焈": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "焉": {
         "kr": "언",
@@ -36181,7 +36181,7 @@ const hanjaToHangul = {
     },
     "煕": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "煖": {
         "kr": "난",
@@ -36361,7 +36361,7 @@ const hanjaToHangul = {
     },
     "熂": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "熃": {
         "kr": "무",
@@ -36385,7 +36385,7 @@ const hanjaToHangul = {
     },
     "熈": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "熉": {
         "kr": "운",
@@ -36453,7 +36453,7 @@ const hanjaToHangul = {
     },
     "熙": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "熚": {
         "kr": "필",
@@ -36521,7 +36521,7 @@ const hanjaToHangul = {
     },
     "熪": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "熫": {
         "kr": "자",
@@ -36581,11 +36581,11 @@ const hanjaToHangul = {
     },
     "熹": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "熺": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "熻": {
         "kr": "흡",
@@ -36769,7 +36769,7 @@ const hanjaToHangul = {
     },
     "燨": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "燩": {
         "kr": "격",
@@ -36837,7 +36837,7 @@ const hanjaToHangul = {
     },
     "燹": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "燺": {
         "kr": "고",
@@ -36945,7 +36945,7 @@ const hanjaToHangul = {
     },
     "爔": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "爕": {
         "kr": "섭",
@@ -37113,7 +37113,7 @@ const hanjaToHangul = {
     },
     "爾": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "爿": {
         "kr": "장",
@@ -37353,7 +37353,7 @@ const hanjaToHangul = {
     },
     "牺": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "牻": {
         "kr": "방",
@@ -37381,11 +37381,11 @@ const hanjaToHangul = {
     },
     "犁": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "犂": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "犃": {
         "kr": "부",
@@ -37457,7 +37457,7 @@ const hanjaToHangul = {
     },
     "犔": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "犕": {
         "kr": "비",
@@ -37485,7 +37485,7 @@ const hanjaToHangul = {
     },
     "犛": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "犜": {
         "kr": "돈",
@@ -37505,7 +37505,7 @@ const hanjaToHangul = {
     },
     "犠": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "犡": {
         "kr": "예",
@@ -37533,7 +37533,7 @@ const hanjaToHangul = {
     },
     "犧": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "犨": {
         "kr": "주",
@@ -37693,7 +37693,7 @@ const hanjaToHangul = {
     },
     "狏": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "狐": {
         "kr": "호",
@@ -37713,7 +37713,7 @@ const hanjaToHangul = {
     },
     "狔": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "狕": {
         "kr": "요",
@@ -37849,7 +37849,7 @@ const hanjaToHangul = {
     },
     "狶": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "狷": {
         "kr": "견",
@@ -37857,7 +37857,7 @@ const hanjaToHangul = {
     },
     "狸": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "狹": {
         "kr": "협",
@@ -37893,7 +37893,7 @@ const hanjaToHangul = {
     },
     "猁": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "猂": {
         "kr": "한",
@@ -38681,7 +38681,7 @@ const hanjaToHangul = {
     },
     "珆": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "珇": {
         "kr": "조",
@@ -38805,7 +38805,7 @@ const hanjaToHangul = {
     },
     "珥": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "珦": {
         "kr": "향",
@@ -38937,7 +38937,7 @@ const hanjaToHangul = {
     },
     "理": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "琇": {
         "kr": "수",
@@ -38957,7 +38957,7 @@ const hanjaToHangul = {
     },
     "琋": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "琌": {
         "kr": "능",
@@ -38965,7 +38965,7 @@ const hanjaToHangul = {
     },
     "琍": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "琎": {
         "kr": "진",
@@ -39437,7 +39437,7 @@ const hanjaToHangul = {
     },
     "璃": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "璄": {
         "kr": "영",
@@ -39893,7 +39893,7 @@ const hanjaToHangul = {
     },
     "瓵": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "瓶": {
         "kr": "병",
@@ -39921,7 +39921,7 @@ const hanjaToHangul = {
     },
     "瓼": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "瓽": {
         "kr": "당",
@@ -39957,7 +39957,7 @@ const hanjaToHangul = {
     },
     "甅": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "甆": {
         "kr": "자",
@@ -40385,7 +40385,7 @@ const hanjaToHangul = {
     },
     "異": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "畱": {
         "kr": "유",
@@ -40757,7 +40757,7 @@ const hanjaToHangul = {
     },
     "痍": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "痎": {
         "kr": "해",
@@ -40841,7 +40841,7 @@ const hanjaToHangul = {
     },
     "痢": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "痣": {
         "kr": "지",
@@ -41857,7 +41857,7 @@ const hanjaToHangul = {
     },
     "盠": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "盡": {
         "kr": "진",
@@ -42085,7 +42085,7 @@ const hanjaToHangul = {
     },
     "眙": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "眚": {
         "kr": "생",
@@ -42129,7 +42129,7 @@ const hanjaToHangul = {
     },
     "眤": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "眥": {
         "kr": "자",
@@ -42181,11 +42181,11 @@ const hanjaToHangul = {
     },
     "眱": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "眲": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "眳": {
         "kr": "명",
@@ -42297,7 +42297,7 @@ const hanjaToHangul = {
     },
     "睎": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "睏": {
         "kr": "곤",
@@ -42357,7 +42357,7 @@ const hanjaToHangul = {
     },
     "睝": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "睞": {
         "kr": "내",
@@ -42613,7 +42613,7 @@ const hanjaToHangul = {
     },
     "瞝": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "瞞": {
         "kr": "만",
@@ -42649,7 +42649,7 @@ const hanjaToHangul = {
     },
     "瞦": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "瞧": {
         "kr": "초",
@@ -42841,7 +42841,7 @@ const hanjaToHangul = {
     },
     "矖": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "矗": {
         "kr": "촉",
@@ -44041,7 +44041,7 @@ const hanjaToHangul = {
     },
     "礂": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "礃": {
         "kr": "장",
@@ -44425,7 +44425,7 @@ const hanjaToHangul = {
     },
     "祢": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "祣": {
         "kr": "여",
@@ -44701,7 +44701,7 @@ const hanjaToHangul = {
     },
     "禧": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "禨": {
         "kr": "기",
@@ -44737,7 +44737,7 @@ const hanjaToHangul = {
     },
     "禰": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "禱": {
         "kr": "도",
@@ -44781,7 +44781,7 @@ const hanjaToHangul = {
     },
     "离": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "禼": {
         "kr": "설",
@@ -44913,7 +44913,7 @@ const hanjaToHangul = {
     },
     "秜": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "秝": {
         "kr": "역",
@@ -45037,7 +45037,7 @@ const hanjaToHangul = {
     },
     "移": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "秼": {
         "kr": "주",
@@ -45057,7 +45057,7 @@ const hanjaToHangul = {
     },
     "稀": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "稁": {
         "kr": "고",
@@ -45513,7 +45513,7 @@ const hanjaToHangul = {
     },
     "穲": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "穳": {
         "kr": "찬",
@@ -46017,7 +46017,7 @@ const hanjaToHangul = {
     },
     "竰": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "竱": {
         "kr": "전",
@@ -46169,7 +46169,7 @@ const hanjaToHangul = {
     },
     "笖": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "笗": {
         "kr": "동",
@@ -46477,7 +46477,7 @@ const hanjaToHangul = {
     },
     "筣": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "筤": {
         "kr": "낭",
@@ -46813,7 +46813,7 @@ const hanjaToHangul = {
     },
     "箷": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "箸": {
         "kr": "저",
@@ -47045,7 +47045,7 @@ const hanjaToHangul = {
     },
     "篱": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "篲": {
         "kr": "수",
@@ -47117,7 +47117,7 @@ const hanjaToHangul = {
     },
     "簃": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "簄": {
         "kr": "호",
@@ -47537,7 +47537,7 @@ const hanjaToHangul = {
     },
     "籬": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "籭": {
         "kr": "사",
@@ -47721,7 +47721,7 @@ const hanjaToHangul = {
     },
     "粚": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "粛": {
         "kr": "숙",
@@ -47789,7 +47789,7 @@ const hanjaToHangul = {
     },
     "粫": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "粬": {
         "kr": "곡",
@@ -47825,7 +47825,7 @@ const hanjaToHangul = {
     },
     "粴": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "粵": {
         "kr": "월",
@@ -47929,7 +47929,7 @@ const hanjaToHangul = {
     },
     "糎": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "糏": {
         "kr": "설",
@@ -48749,7 +48749,7 @@ const hanjaToHangul = {
     },
     "綛": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "綜": {
         "kr": "종",
@@ -49333,7 +49333,7 @@ const hanjaToHangul = {
     },
     "縭": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "縮": {
         "kr": "축",
@@ -49457,7 +49457,7 @@ const hanjaToHangul = {
     },
     "繌": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "繍": {
         "kr": "수",
@@ -49557,7 +49557,7 @@ const hanjaToHangul = {
     },
     "繥": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "繦": {
         "kr": "강",
@@ -49769,7 +49769,7 @@ const hanjaToHangul = {
     },
     "纚": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "纛": {
         "kr": "독",
@@ -50309,7 +50309,7 @@ const hanjaToHangul = {
     },
     "缡": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "缢": {
         "kr": "액",
@@ -50661,7 +50661,7 @@ const hanjaToHangul = {
     },
     "罹": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "罺": {
         "kr": "조",
@@ -50817,11 +50817,11 @@ const hanjaToHangul = {
     },
     "羠": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "羡": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "羢": {
         "kr": "융",
@@ -50889,7 +50889,7 @@ const hanjaToHangul = {
     },
     "羲": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "羳": {
         "kr": "번",
@@ -50913,7 +50913,7 @@ const hanjaToHangul = {
     },
     "羸": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "羹": {
         "kr": "갱",
@@ -51249,7 +51249,7 @@ const hanjaToHangul = {
     },
     "而": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "耍": {
         "kr": "사",
@@ -51405,7 +51405,7 @@ const hanjaToHangul = {
     },
     "耳": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "耴": {
         "kr": "첩",
@@ -51517,7 +51517,7 @@ const hanjaToHangul = {
     },
     "聏": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "聐": {
         "kr": "알",
@@ -51729,7 +51729,7 @@ const hanjaToHangul = {
     },
     "肄": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "肅": {
         "kr": "숙",
@@ -51793,7 +51793,7 @@ const hanjaToHangul = {
     },
     "肔": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "肕": {
         "kr": "인",
@@ -52041,7 +52041,7 @@ const hanjaToHangul = {
     },
     "胒": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "胓": {
         "kr": "평",
@@ -52109,7 +52109,7 @@ const hanjaToHangul = {
     },
     "胣": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "胤": {
         "kr": "윤",
@@ -52161,7 +52161,7 @@ const hanjaToHangul = {
     },
     "胰": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "胱": {
         "kr": "광",
@@ -52197,7 +52197,7 @@ const hanjaToHangul = {
     },
     "胹": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "胺": {
         "kr": "알",
@@ -52445,7 +52445,7 @@ const hanjaToHangul = {
     },
     "脷": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "脸": {
         "kr": "검",
@@ -52717,7 +52717,7 @@ const hanjaToHangul = {
     },
     "腻": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "腼": {
         "kr": "면",
@@ -52901,7 +52901,7 @@ const hanjaToHangul = {
     },
     "膩": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "膪": {
         "kr": "시",
@@ -53125,7 +53125,7 @@ const hanjaToHangul = {
     },
     "臡": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "臢": {
         "kr": "잠",
@@ -53517,7 +53517,7 @@ const hanjaToHangul = {
     },
     "艃": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "艄": {
         "kr": "소",
@@ -54149,11 +54149,11 @@ const hanjaToHangul = {
     },
     "苡": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "苢": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "苣": {
         "kr": "거",
@@ -54177,7 +54177,7 @@ const hanjaToHangul = {
     },
     "苨": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "苩": {
         "kr": "백",
@@ -54573,7 +54573,7 @@ const hanjaToHangul = {
     },
     "荋": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "荌": {
         "kr": "안",
@@ -54597,7 +54597,7 @@ const hanjaToHangul = {
     },
     "荑": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "荒": {
         "kr": "황",
@@ -54729,7 +54729,7 @@ const hanjaToHangul = {
     },
     "荲": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "荳": {
         "kr": "두",
@@ -54797,7 +54797,7 @@ const hanjaToHangul = {
     },
     "莃": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "莄": {
         "kr": "경",
@@ -54805,7 +54805,7 @@ const hanjaToHangul = {
     },
     "莅": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "莆": {
         "kr": "보",
@@ -54821,7 +54821,7 @@ const hanjaToHangul = {
     },
     "莉": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "莊": {
         "kr": "장",
@@ -55161,7 +55161,7 @@ const hanjaToHangul = {
     },
     "菞": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "菟": {
         "kr": "도",
@@ -55929,7 +55929,7 @@ const hanjaToHangul = {
     },
     "蒞": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "蒟": {
         "kr": "구",
@@ -56193,7 +56193,7 @@ const hanjaToHangul = {
     },
     "蓠": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "蓡": {
         "kr": "삼",
@@ -56569,7 +56569,7 @@ const hanjaToHangul = {
     },
     "蔾": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "蔿": {
         "kr": "위",
@@ -57081,7 +57081,7 @@ const hanjaToHangul = {
     },
     "薾": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "薿": {
         "kr": "의",
@@ -57577,7 +57577,7 @@ const hanjaToHangul = {
     },
     "蘺": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "蘻": {
         "kr": "계",
@@ -58037,7 +58037,7 @@ const hanjaToHangul = {
     },
     "蚭": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "蚮": {
         "kr": "특",
@@ -58225,7 +58225,7 @@ const hanjaToHangul = {
     },
     "蛜": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "蛝": {
         "kr": "한",
@@ -58265,7 +58265,7 @@ const hanjaToHangul = {
     },
     "蛦": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "蛧": {
         "kr": "망",
@@ -58409,7 +58409,7 @@ const hanjaToHangul = {
     },
     "蜊": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "蜋": {
         "kr": "낭",
@@ -58961,7 +58961,7 @@ const hanjaToHangul = {
     },
     "螔": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "螕": {
         "kr": "비",
@@ -59061,7 +59061,7 @@ const hanjaToHangul = {
     },
     "螭": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "螮": {
         "kr": "체",
@@ -59189,7 +59189,7 @@ const hanjaToHangul = {
     },
     "蟍": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "蟎": {
         "kr": "만",
@@ -59273,7 +59273,7 @@ const hanjaToHangul = {
     },
     "蟢": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "蟣": {
         "kr": "기",
@@ -59565,7 +59565,7 @@ const hanjaToHangul = {
     },
     "蠫": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "蠬": {
         "kr": "용",
@@ -59681,7 +59681,7 @@ const hanjaToHangul = {
     },
     "衈": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "衉": {
         "kr": "객",
@@ -59817,7 +59817,7 @@ const hanjaToHangul = {
     },
     "衪": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "衫": {
         "kr": "삼",
@@ -60001,7 +60001,7 @@ const hanjaToHangul = {
     },
     "袘": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "袙": {
         "kr": "파",
@@ -60105,7 +60105,7 @@ const hanjaToHangul = {
     },
     "袲": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "袳": {
         "kr": "치",
@@ -60141,7 +60141,7 @@ const hanjaToHangul = {
     },
     "袻": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "袼": {
         "kr": "각",
@@ -60221,7 +60221,7 @@ const hanjaToHangul = {
     },
     "裏": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "裐": {
         "kr": "견",
@@ -60293,7 +60293,7 @@ const hanjaToHangul = {
     },
     "裡": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "裢": {
         "kr": "연",
@@ -60629,7 +60629,7 @@ const hanjaToHangul = {
     },
     "褵": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "褶": {
         "kr": "습",
@@ -61509,7 +61509,7 @@ const hanjaToHangul = {
     },
     "訑": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "訒": {
         "kr": "인",
@@ -61729,7 +61729,7 @@ const hanjaToHangul = {
     },
     "詈": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "詉": {
         "kr": "노",
@@ -61765,11 +61765,11 @@ const hanjaToHangul = {
     },
     "詑": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "詒": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "詓": {
         "kr": "거",
@@ -61953,7 +61953,7 @@ const hanjaToHangul = {
     },
     "誀": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "誁": {
         "kr": "병",
@@ -62025,7 +62025,7 @@ const hanjaToHangul = {
     },
     "誒": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "誓": {
         "kr": "서",
@@ -62621,7 +62621,7 @@ const hanjaToHangul = {
     },
     "謧": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "謨": {
         "kr": "모",
@@ -62701,7 +62701,7 @@ const hanjaToHangul = {
     },
     "謻": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "謼": {
         "kr": "호",
@@ -62745,7 +62745,7 @@ const hanjaToHangul = {
     },
     "譆": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "譇": {
         "kr": "차",
@@ -63305,7 +63305,7 @@ const hanjaToHangul = {
     },
     "诒": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "诓": {
         "kr": "광",
@@ -63449,7 +63449,7 @@ const hanjaToHangul = {
     },
     "诶": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "请": {
         "kr": "청",
@@ -63905,7 +63905,7 @@ const hanjaToHangul = {
     },
     "豨": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "豩": {
         "kr": "빈",
@@ -63965,7 +63965,7 @@ const hanjaToHangul = {
     },
     "豷": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "豸": {
         "kr": "치",
@@ -64053,7 +64053,7 @@ const hanjaToHangul = {
     },
     "貍": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "貎": {
         "kr": "예",
@@ -64145,7 +64145,7 @@ const hanjaToHangul = {
     },
     "貤": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "貥": {
         "kr": "항",
@@ -64185,7 +64185,7 @@ const hanjaToHangul = {
     },
     "貮": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "貯": {
         "kr": "저",
@@ -64205,7 +64205,7 @@ const hanjaToHangul = {
     },
     "貳": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "貴": {
         "kr": "귀",
@@ -64245,7 +64245,7 @@ const hanjaToHangul = {
     },
     "貽": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "貾": {
         "kr": "지",
@@ -64705,7 +64705,7 @@ const hanjaToHangul = {
     },
     "贰": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "贱": {
         "kr": "천",
@@ -64749,7 +64749,7 @@ const hanjaToHangul = {
     },
     "贻": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "贼": {
         "kr": "적",
@@ -65217,7 +65217,7 @@ const hanjaToHangul = {
     },
     "趰": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "趱": {
         "kr": "찬",
@@ -65393,7 +65393,7 @@ const hanjaToHangul = {
     },
     "跜": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "距": {
         "kr": "거",
@@ -65409,7 +65409,7 @@ const hanjaToHangul = {
     },
     "跠": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "跡": {
         "kr": "적",
@@ -66561,7 +66561,7 @@ const hanjaToHangul = {
     },
     "輀": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "輁": {
         "kr": "공",
@@ -66929,7 +66929,7 @@ const hanjaToHangul = {
     },
     "轜": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "轝": {
         "kr": "여",
@@ -67353,7 +67353,7 @@ const hanjaToHangul = {
     },
     "迆": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "过": {
         "kr": "과",
@@ -67461,7 +67461,7 @@ const hanjaToHangul = {
     },
     "迡": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "迢": {
         "kr": "초",
@@ -67473,7 +67473,7 @@ const hanjaToHangul = {
     },
     "迤": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "迥": {
         "kr": "형",
@@ -67493,7 +67493,7 @@ const hanjaToHangul = {
     },
     "迩": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "迪": {
         "kr": "적",
@@ -67525,7 +67525,7 @@ const hanjaToHangul = {
     },
     "迱": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "迲": {
         "kr": "겁",
@@ -67565,7 +67565,7 @@ const hanjaToHangul = {
     },
     "迻": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "迼": {
         "kr": "결",
@@ -67737,7 +67737,7 @@ const hanjaToHangul = {
     },
     "逦": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "逧": {
         "kr": "곡",
@@ -68125,7 +68125,7 @@ const hanjaToHangul = {
     },
     "邇": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "邈": {
         "kr": "막",
@@ -68161,7 +68161,7 @@ const hanjaToHangul = {
     },
     "邐": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "邑": {
         "kr": "읍",
@@ -68421,7 +68421,7 @@ const hanjaToHangul = {
     },
     "郑": {
         "kr": "정",
-        "rom": "Jeong"
+        "rom": "Jung"
     },
     "郒": {
         "kr": "낭",
@@ -68925,7 +68925,7 @@ const hanjaToHangul = {
     },
     "酏": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "酐": {
         "kr": "항",
@@ -69281,7 +69281,7 @@ const hanjaToHangul = {
     },
     "醨": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "醩": {
         "kr": "조",
@@ -69425,7 +69425,7 @@ const hanjaToHangul = {
     },
     "里": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "重": {
         "kr": "중",
@@ -69441,11 +69441,11 @@ const hanjaToHangul = {
     },
     "釐": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "金": {
-        "kr": "금",
-        "rom": "Geum"
+        "kr": "김",
+        "rom": "Kim"
     },
     "釒": {
         "kr": "금",
@@ -69817,7 +69817,7 @@ const hanjaToHangul = {
     },
     "鈮": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鈯": {
         "kr": "돌",
@@ -70049,7 +70049,7 @@ const hanjaToHangul = {
     },
     "鉨": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鉩": {
         "kr": "엽",
@@ -70077,7 +70077,7 @@ const hanjaToHangul = {
     },
     "鉯": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鉰": {
         "kr": "사",
@@ -70121,7 +70121,7 @@ const hanjaToHangul = {
     },
     "鉺": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鉻": {
         "kr": "낙",
@@ -70573,7 +70573,7 @@ const hanjaToHangul = {
     },
     "鋫": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鋬": {
         "kr": "반",
@@ -70593,7 +70593,7 @@ const hanjaToHangul = {
     },
     "鋰": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鋱": {
         "kr": "특",
@@ -70677,7 +70677,7 @@ const hanjaToHangul = {
     },
     "錅": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "錆": {
         "kr": "창",
@@ -71969,7 +71969,7 @@ const hanjaToHangul = {
     },
     "鑈": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鑉": {
         "kr": "탑",
@@ -72497,7 +72497,7 @@ const hanjaToHangul = {
     },
     "铌": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "铍": {
         "kr": "피",
@@ -72521,7 +72521,7 @@ const hanjaToHangul = {
     },
     "铒": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "铓": {
         "kr": "망",
@@ -72713,7 +72713,7 @@ const hanjaToHangul = {
     },
     "锂": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "锃": {
         "kr": "정",
@@ -74053,7 +74053,7 @@ const hanjaToHangul = {
     },
     "陑": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "陒": {
         "kr": "궤",
@@ -74417,11 +74417,11 @@ const hanjaToHangul = {
     },
     "隬": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "隭": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "隮": {
         "kr": "제",
@@ -74453,11 +74453,11 @@ const hanjaToHangul = {
     },
     "隵": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "隶": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "隷": {
         "kr": "예",
@@ -74633,7 +74633,7 @@ const hanjaToHangul = {
     },
     "離": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "難": {
         "kr": "난",
@@ -74993,7 +74993,7 @@ const hanjaToHangul = {
     },
     "霼": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "霽": {
         "kr": "제",
@@ -75813,7 +75813,7 @@ const hanjaToHangul = {
     },
     "頉": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "頊": {
         "kr": "욱",
@@ -75921,11 +75921,11 @@ const hanjaToHangul = {
     },
     "頤": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "頥": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "頦": {
         "kr": "해",
@@ -76073,7 +76073,7 @@ const hanjaToHangul = {
     },
     "顊": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "顋": {
         "kr": "시",
@@ -76353,7 +76353,7 @@ const hanjaToHangul = {
     },
     "颐": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "频": {
         "kr": "빈",
@@ -76753,7 +76753,7 @@ const hanjaToHangul = {
     },
     "飴": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "飵": {
         "kr": "작",
@@ -76849,7 +76849,7 @@ const hanjaToHangul = {
     },
     "餌": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "餍": {
         "kr": "염",
@@ -76901,7 +76901,7 @@ const hanjaToHangul = {
     },
     "餙": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "餚": {
         "kr": "효",
@@ -77041,7 +77041,7 @@ const hanjaToHangul = {
     },
     "餼": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "餽": {
         "kr": "궤",
@@ -77113,7 +77113,7 @@ const hanjaToHangul = {
     },
     "饎": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "饏": {
         "kr": "담",
@@ -77221,7 +77221,7 @@ const hanjaToHangul = {
     },
     "饩": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "饪": {
         "kr": "임",
@@ -77265,11 +77265,11 @@ const hanjaToHangul = {
     },
     "饴": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "饵": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "饶": {
         "kr": "요",
@@ -77425,7 +77425,7 @@ const hanjaToHangul = {
     },
     "馜": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "馝": {
         "kr": "필",
@@ -77745,7 +77745,7 @@ const hanjaToHangul = {
     },
     "駬": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "駭": {
         "kr": "해",
@@ -78805,7 +78805,7 @@ const hanjaToHangul = {
     },
     "髵": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "髶": {
         "kr": "용",
@@ -78853,7 +78853,7 @@ const hanjaToHangul = {
     },
     "鬁": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鬂": {
         "kr": "빈",
@@ -79173,7 +79173,7 @@ const hanjaToHangul = {
     },
     "魑": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "魒": {
         "kr": "표",
@@ -79481,7 +79481,7 @@ const hanjaToHangul = {
     },
     "鮞": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鮟": {
         "kr": "안",
@@ -79653,7 +79653,7 @@ const hanjaToHangul = {
     },
     "鯉": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鯊": {
         "kr": "사",
@@ -79677,7 +79677,7 @@ const hanjaToHangul = {
     },
     "鯏": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鯐": {
         "kr": "주",
@@ -79685,7 +79685,7 @@ const hanjaToHangul = {
     },
     "鯑": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "鯒": {
         "kr": "용",
@@ -79793,7 +79793,7 @@ const hanjaToHangul = {
     },
     "鯬": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鯭": {
         "kr": "맹",
@@ -80233,7 +80233,7 @@ const hanjaToHangul = {
     },
     "鱚": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "鱛": {
         "kr": "증",
@@ -80469,7 +80469,7 @@ const hanjaToHangul = {
     },
     "鲕": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鲖": {
         "kr": "동",
@@ -80529,7 +80529,7 @@ const hanjaToHangul = {
     },
     "鲤": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鲥": {
         "kr": "시",
@@ -81085,7 +81085,7 @@ const hanjaToHangul = {
     },
     "鴯": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鴰": {
         "kr": "괄",
@@ -81245,7 +81245,7 @@ const hanjaToHangul = {
     },
     "鵗": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "鵘": {
         "kr": "군",
@@ -81461,7 +81461,7 @@ const hanjaToHangul = {
     },
     "鶍": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鶎": {
         "kr": "종",
@@ -82037,7 +82037,7 @@ const hanjaToHangul = {
     },
     "鸝": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鸞": {
         "kr": "난",
@@ -82145,7 +82145,7 @@ const hanjaToHangul = {
     },
     "鸸": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鸹": {
         "kr": "괄",
@@ -82185,7 +82185,7 @@ const hanjaToHangul = {
     },
     "鹂": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "鹃": {
         "kr": "견",
@@ -82649,7 +82649,7 @@ const hanjaToHangul = {
     },
     "麶": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "麷": {
         "kr": "풍",
@@ -82753,7 +82753,7 @@ const hanjaToHangul = {
     },
     "黐": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "黑": {
         "kr": "흑",
@@ -82813,7 +82813,7 @@ const hanjaToHangul = {
     },
     "黟": {
         "kr": "이",
-        "rom": "I"
+        "rom": "Lee"
     },
     "黠": {
         "kr": "힐",
@@ -83209,7 +83209,7 @@ const hanjaToHangul = {
     },
     "齂": {
         "kr": "희",
-        "rom": "Hui"
+        "rom": "Hee"
     },
     "齃": {
         "kr": "알",
